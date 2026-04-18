@@ -1,0 +1,316 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 9",
+      "description": "An apple mobile which is nothing like apple",
+      "price": 549,
+      "rating": 4.69,
+      "thumbnail": "https://picsum.photos/seed/p1/300/300"
+    },
+    {
+      "id": "2",
+      "title": "iPhone X",
+      "description": "SIM-Free, Model A19211",
+      "price": 899,
+      "rating": 4.44,
+      "thumbnail": "https://picsum.photos/seed/p2/300/300"
+    },
+    {
+      "id": "3",
+      "title": "Samsung Galaxy S9",
+      "description": "Super AMOLED display",
+      "price": 499,
+      "rating": 4.25,
+      "thumbnail": "https://picsum.photos/seed/p3/300/300"
+    },
+    {
+      "id": "4",
+      "title": "Samsung Galaxy S10",
+      "description": "Infinity-O Display",
+      "price": 699,
+      "rating": 4.35,
+      "thumbnail": "https://picsum.photos/seed/p4/300/300"
+    },
+    {
+      "id": "5",
+      "title": "Huawei P30",
+      "description": "Leica Triple Camera",
+      "price": 599,
+      "rating": 4.3,
+      "thumbnail": "https://picsum.photos/seed/p5/300/300"
+    },
+    {
+      "id": "6",
+      "title": "MacBook Pro",
+      "description": "Apple laptop with M1 chip",
+      "price": 1299,
+      "rating": 4.8,
+      "thumbnail": "https://picsum.photos/seed/p6/300/300"
+    },
+    {
+      "id": "7",
+      "title": "MacBook Air",
+      "description": "Lightweight and powerful",
+      "price": 999,
+      "rating": 4.7,
+      "thumbnail": "https://picsum.photos/seed/p7/300/300"
+    },
+    {
+      "id": "8",
+      "title": "Dell XPS 13",
+      "description": "Compact and premium laptop",
+      "price": 1099,
+      "rating": 4.6,
+      "thumbnail": "https://picsum.photos/seed/p8/300/300"
+    },
+    {
+      "id": "9",
+      "title": "HP Spectre x360",
+      "description": "2-in-1 convertible laptop",
+      "price": 1199,
+      "rating": 4.5,
+      "thumbnail": "https://picsum.photos/seed/p9/300/300"
+    },
+    {
+      "id": "10",
+      "title": "Lenovo ThinkPad X1",
+      "description": "Business-class ultrabook",
+      "price": 1399,
+      "rating": 4.7,
+      "thumbnail": "https://picsum.photos/seed/p10/300/300"
+    },
+    {
+      "id": "11",
+      "title": "Sony WH-1000XM4",
+      "description": "Noise cancelling headphones",
+      "price": 349,
+      "rating": 4.9,
+      "thumbnail": "https://picsum.photos/seed/p11/300/300"
+    },
+    {
+      "id": "12",
+      "title": "AirPods Pro",
+      "description": "Active noise cancellation",
+      "price": 249,
+      "rating": 4.6,
+      "thumbnail": "https://picsum.photos/seed/p12/300/300"
+    },
+    {
+      "id": "13",
+      "title": "JBL Charge 5",
+      "description": "Portable Bluetooth speaker",
+      "price": 179,
+      "rating": 4.4,
+      "thumbnail": "https://picsum.photos/seed/p13/300/300"
+    },
+    {
+      "id": "14",
+      "title": "Apple Watch Series 8",
+      "description": "Advanced health tracking",
+      "price": 399,
+      "rating": 4.8,
+      "thumbnail": "https://picsum.photos/seed/p14/300/300"
+    },
+    {
+      "id": "15",
+      "title": "Samsung Galaxy Watch 5",
+      "description": "Fitness and wellness watch",
+      "price": 299,
+      "rating": 4.5,
+      "thumbnail": "https://picsum.photos/seed/p15/300/300"
+    },
+    {
+      "id": "16",
+      "title": "iPad Pro",
+      "description": "Liquid Retina display",
+      "price": 799,
+      "rating": 4.9,
+      "thumbnail": "https://picsum.photos/seed/p16/300/300"
+    },
+    {
+      "id": "17",
+      "title": "iPad Air",
+      "description": "Powerful and colorful tablet",
+      "price": 599,
+      "rating": 4.7,
+      "thumbnail": "https://picsum.photos/seed/p17/300/300"
+    },
+    {
+      "id": "18",
+      "title": "Samsung Galaxy Tab S8",
+      "description": "Premium Android tablet",
+      "price": 649,
+      "rating": 4.6,
+      "thumbnail": "https://picsum.photos/seed/p18/300/300"
+    },
+    {
+      "id": "19",
+      "title": "Amazon Echo Dot",
+      "description": "Smart speaker with Alexa",
+      "price": 49,
+      "rating": 4.3,
+      "thumbnail": "https://picsum.photos/seed/p19/300/300"
+    },
+    {
+      "id": "20",
+      "title": "Google Nest Hub",
+      "description": "Smart display for home",
+      "price": 99,
+      "rating": 4.4,
+      "thumbnail": "https://picsum.photos/seed/p20/300/300"
+    },
+    {
+      "id": "21",
+      "title": "PlayStation 5",
+      "description": "Next-gen gaming console",
+      "price": 499,
+      "rating": 4.9,
+      "thumbnail": "https://picsum.photos/seed/p21/300/300"
+    },
+    {
+      "id": "22",
+      "title": "Xbox Series X",
+      "description": "Powerful gaming console",
+      "price": 499,
+      "rating": 4.8,
+      "thumbnail": "https://picsum.photos/seed/p22/300/300"
+    },
+    {
+      "id": "23",
+      "title": "Nintendo Switch",
+      "description": "Hybrid gaming console",
+      "price": 299,
+      "rating": 4.7,
+      "thumbnail": "https://picsum.photos/seed/p23/300/300"
+    },
+    {
+      "id": "24",
+      "title": "Logitech MX Master 3",
+      "description": "Advanced wireless mouse",
+      "price": 99,
+      "rating": 4.8,
+      "thumbnail": "https://picsum.photos/seed/p24/300/300"
+    },
+    {
+      "id": "25",
+      "title": "Keychron K6",
+      "description": "Mechanical wireless keyboard",
+      "price": 89,
+      "rating": 4.6,
+      "thumbnail": "https://picsum.photos/seed/p25/300/300"
+    },
+    {
+      "id": "26",
+      "title": "Canon EOS R5",
+      "description": "Professional mirrorless camera",
+      "price": 3899,
+      "rating": 4.9,
+      "thumbnail": "https://picsum.photos/seed/p26/300/300"
+    },
+    {
+      "id": "27",
+      "title": "Sony A7 III",
+      "description": "Full-frame mirrorless camera",
+      "price": 1999,
+      "rating": 4.8,
+      "thumbnail": "https://picsum.photos/seed/p27/300/300"
+    },
+    {
+      "id": "28",
+      "title": "GoPro Hero 11",
+      "description": "Action camera with 5K video",
+      "price": 399,
+      "rating": 4.7,
+      "thumbnail": "https://picsum.photos/seed/p28/300/300"
+    },
+    {
+      "id": "29",
+      "title": "DJI Mini 3 Pro",
+      "description": "Compact camera drone",
+      "price": 759,
+      "rating": 4.8,
+      "thumbnail": "https://picsum.photos/seed/p29/300/300"
+    },
+    {
+      "id": "30",
+      "title": "Fitbit Charge 5",
+      "description": "Advanced fitness tracker",
+      "price": 179,
+      "rating": 4.4,
+      "thumbnail": "https://picsum.photos/seed/p30/300/300"
+    },
+    {
+      "id": "ee16beda-8a7f-4725-999b-e54b74579a36",
+      "title": "Bell",
+      "description": "Belltu",
+      "price": 570,
+      "rating": 5,
+      "thumbnail": "https://picsum.photos/seed/p70/300/300"
+    },
+    {
+      "id": "fad808cd-8d04-4a0a-9d46-a083cd5356b9",
+      "title": "Hola",
+      "description": "Holabola",
+      "price": 1000,
+      "rating": 5,
+      "thumbnail": "https://picsum.photos/seed/p70/300/300"
+    },
+    {
+      "id": "386aa3e6-1041-4de6-8027-8e925f56ed3f",
+      "title": "Hola",
+      "description": "Holabola",
+      "price": 1000,
+      "rating": 5,
+      "thumbnail": "https://picsum.photos/seed/p74/300/300"
+    },
+    {
+      "id": "2dc4bcff-420d-4c3c-a6c3-54ed9384e275",
+      "title": "dfeee",
+      "description": "adfea",
+      "price": 4,
+      "rating": 5,
+      "thumbnail": "adsfead"
+    },
+    {
+      "id": "4b2f7ab2-6b46-40c3-8c91-162792c2f8cf",
+      "title": "dfeee",
+      "description": "adfea",
+      "price": 4,
+      "rating": 5,
+      "thumbnail": "adsfead"
+    },
+    {
+      "id": "6ac1ce43-f370-406f-bd41-898e51a2e1b2",
+      "title": "dfeee",
+      "description": "adfea",
+      "price": 4,
+      "rating": 5,
+      "thumbnail": "adsfead"
+    },
+    {
+      "id": "7ce33049-8f8b-4662-a4a1-99c137220426",
+      "title": "dfeee",
+      "description": "adfea",
+      "price": 4,
+      "rating": 5,
+      "thumbnail": "adsfead"
+    },
+    {
+      "id": "9a4043fd-e911-4566-a00b-e9954a5c1281",
+      "title": "dfeee",
+      "description": "adfea",
+      "price": 4,
+      "rating": 5,
+      "thumbnail": "adsfead"
+    },
+    {
+      "id": "e9f148ef-a456-47c8-8086-68debe1355f2",
+      "title": "dfeee",
+      "description": "adfea",
+      "price": 4,
+      "rating": 5,
+      "thumbnail": "adsfeadkgjfklsdfgg"
+    }
+  ]
+}

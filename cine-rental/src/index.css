@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #00d991;
+}
+
+.dark {
+  @apply bg-[#171923] text-white;
+}
+
+.container {
+  @apply mx-auto p-5;
+}

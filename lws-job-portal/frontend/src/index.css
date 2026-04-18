@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+@theme {
+  --color-border: hsl(214.3, 31.8%, 91.4%);
+  --color-input: hsl(214.3, 31.8%, 91.4%);
+  --color-ring: hsl(222.2, 84%, 4.9%);
+  --color-background: hsl(0, 0%, 100%);
+  --color-foreground: hsl(222.2, 84%, 4.9%);
+  --color-primary: hsl(222.2, 47.4%, 11.2%);
+  --color-primary-foreground: hsl(210, 40%, 98%);
+  --color-secondary: hsl(210, 40%, 96.1%);
+  --color-secondary-foreground: hsl(222.2, 47.4%, 11.2%);
+  --color-muted: hsl(210, 40%, 96.1%);
+  --color-muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --color-accent: hsl(210, 40%, 96.1%);
+  --color-accent-foreground: hsl(222.2, 47.4%, 11.2%);
+  --color-card: hsl(0, 0%, 100%);
+  --color-card-foreground: hsl(222.2, 84%, 4.9%);
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+/* @layer base {
+  :root {
+    --color-border: 214.3 31.8% 91.4%;
+    --color-input: 214.3 31.8% 91.4%;
+    --color-ring: 222.2 84% 4.9%;
+    --color-background: 0 0% 100%;
+    --color-foreground: 222.2 84% 4.9%;
+    --color-primary: 222.2 47.4% 11.2%;
+    --color-primary-foreground: 210 40% 98%;
+    --color-secondary: 210 40% 96.1%;
+    --color-secondary-foreground: 222.2 47.4% 11.2%;
+    --color-muted: 210 40% 96.1%;
+    --color-muted-foreground: 215.4 16.3% 46.9%;
+    --color-accent: 210 40% 96.1%;
+    --color-accent-foreground: 222.2 47.4% 11.2%;
+    --color-card: 0 0% 100%;
+    --color-card-foreground: 222.2 84% 4.9%;
+  }
+} */
+
+/* @layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors;
+    @apply focus-visible:ring-2 focus-visible:ring-(--color-ring) focus-visible:outline-none;
+    @apply disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))];
+    @apply h-10 px-4 py-2 hover:bg-[hsl(var(--color-primary))]/90;
+  }
+
+  .btn-secondary {
+    @apply bg-[hsl(var(--color-secondary))] text-[hsl(var(--color-secondary-foreground))];
+    @apply h-10 px-4 py-2 hover:bg-[hsl(var(--color-secondary))]/80;
+  }
+
+  .btn-outline {
+    @apply border border-[hsl(var(--color-input))] bg-[hsl(var(--color-background))];
+    @apply hover:bg-[hsl(var(--color-accent))] hover:text-[hsl(var(--color-accent-foreground))];
+    @apply h-10 px-4 py-2;
+  }
+
+  .btn-ghost {
+    @apply hover:bg-[hsl(var(--color-accent))] hover:text-[hsl(var(--color-accent-foreground))];
+    @apply h-10 px-4 py-2;
+  }
+
+  .card {
+    @apply rounded-lg border border-[hsl(var(--color-border))];
+    @apply bg-[hsl(var(--color-card))] text-[hsl(var(--color-card-foreground))] shadow-sm;
+  }
+
+  .input {
+    @apply flex h-10 w-full rounded-md border border-[hsl(var(--color-input))];
+    @apply bg-[hsl(var(--color-background))] px-3 py-2 text-sm;
+    @apply placeholder:text-[hsl(var(--color-muted-foreground))];
+    @apply focus-visible:ring-2 focus-visible:ring-[hsl(var(--color-ring))] focus-visible:outline-none;
+    @apply disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full border border-transparent;
+    @apply px-2.5 py-0.5 text-xs font-semibold transition-colors;
+    @apply focus:ring-2 focus:ring-[hsl(var(--color-ring))] focus:outline-none;
+  }
+
+  .badge-default {
+    @apply bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))];
+    @apply hover:bg-[hsl(var(--color-primary))]/80;
+  }
+
+  .badge-secondary {
+    @apply bg-[hsl(var(--color-secondary))] text-[hsl(var(--color-secondary-foreground))];
+    @apply hover:bg-[hsl(var(--color-secondary))]/80;
+  }
+
+  .badge-outline {
+    @apply border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))];
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded-md bg-[hsl(var(--color-muted))];
+  }
+} */
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors;
+    @apply focus-visible:ring-ring focus-visible:ring-2 focus-visible:outline-none;
+    @apply disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground;
+    @apply hover:bg-primary/90 h-10 px-4 py-2;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground;
+    @apply hover:bg-secondary/80 h-10 px-4 py-2;
+  }
+
+  .btn-outline {
+    @apply border-input bg-background border;
+    @apply hover:bg-accent hover:text-accent-foreground;
+    @apply h-10 px-4 py-2;
+  }
+
+  .btn-ghost {
+    @apply hover:bg-accent hover:text-accent-foreground;
+    @apply h-10 px-4 py-2;
+  }
+
+  .card {
+    @apply border-border rounded-lg border;
+    @apply bg-card text-card-foreground shadow-sm;
+  }
+
+  .input {
+    @apply border-input flex h-10 w-full rounded-md border;
+    @apply bg-background px-3 py-2 text-sm;
+    @apply placeholder:text-muted-foreground;
+    @apply focus-visible:ring-ring focus-visible:ring-2 focus-visible:outline-none;
+    @apply disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .label {
+    @apply text-sm leading-none font-medium;
+    @apply peer-disabled:cursor-not-allowed peer-disabled:opacity-70;
+  }
+
+  .textarea {
+    @apply border-input flex min-h-20 w-full rounded-md border;
+    @apply bg-background px-3 py-2 text-sm;
+    @apply placeholder:text-muted-foreground;
+    @apply focus-visible:ring-ring focus-visible:ring-2 focus-visible:outline-none;
+    @apply disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full border border-transparent;
+    @apply px-2.5 py-0.5 text-xs font-semibold transition-colors;
+    @apply focus:ring-ring focus:ring-2 focus:outline-none;
+  }
+
+  .badge-default {
+    @apply bg-primary text-primary-foreground;
+    @apply hover:bg-primary/80;
+  }
+
+  .badge-secondary {
+    @apply bg-secondary text-secondary-foreground;
+    @apply hover:bg-secondary/80;
+  }
+
+  .badge-outline {
+    @apply border-border text-foreground;
+  }
+
+  .skeleton {
+    @apply bg-muted animate-pulse rounded-md;
+  }
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  min-width: 200px;
+  z-index: 50;
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.role-tab {
+  transition: all 0.2s ease;
+}
+
+.role-tab.active {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
